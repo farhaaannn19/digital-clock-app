@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="dark">
+    <div class="clock-container">
+      <div class="clock-wrapper">
+        <div class="top-bar">
+          <h1 class="title">Digital Clock</h1>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+            Light mode
+          </button>
+        </div>
+
+        <div class="controls" aria-label="Clock controls">
+          <div class="toggle-group" role="group" aria-label="Time format">
+            <button class="format-btn active" data-format="12" type="button">12-hour</button>
+            <button class="format-btn" data-format="24" type="button">24-hour</button>
+          </div>
+
+          <label class="timezone-picker" for="timezoneSelect">
+            <span>Timezone</span>
+            <select id="timezoneSelect">
+              <option value="local">Local time</option>
+              <option value="UTC">UTC</option>
+              <option value="America/New_York">New York</option>
+              <option value="Europe/London">London</option>
+              <option value="Europe/Paris">Paris</option>
+              <option value="Asia/Tokyo">Tokyo</option>
+              <option value="Asia/Kolkata">India</option>
+              <option value="Australia/Sydney">Sydney</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="clock-display" id="clock">
+          <span class="time" id="time">12:00:00</span>
+          <span class="period" id="period">AM</span>
+        </div>
+
+        <div class="date-display" id="date">Monday, January 1, 2024</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
